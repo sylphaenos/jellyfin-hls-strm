@@ -1,0 +1,13 @@
+name: 'HLS Strm'
+guid: 'bf1220b6-a788-415f-b89c-2087e2a89e70'
+version: '1.0.0.0'
+targetAbi: '12.0.0.0'
+framework: 'net10.0'
+imageUrl: 'https://raw.githubusercontent.com/sylphaenos/jellyfin-hls-strm/main/logo.png'
+overview: 'Plays remote HLS .strm files without FFmpeg probing'
+description: 'Plays remote HLS .strm files without FFmpeg probing (fixes forced transcoding and broken metadata).'
+changelog: 'Initial release. Works for any remote HLS .strm URL (.m3u8 in the URL), and ytdlp2STRM /<site>/direct/ links (Twitch, YouTube). Reads video/audio codec and size from the .nfo (<fileinfo><streamdetails>) when present.'
+category: 'General'
+owner: 'sylphaenos'
+artifacts:
+    - 'Jellyfin.Plugin.HlsStrm.dll'
